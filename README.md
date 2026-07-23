@@ -5,7 +5,7 @@ Me chamo Matheus Bordinassi, tenho 20 anos e sou natural do interior de SP. Conc
 
 ### 🤖 Linguagens e Tecnologias
 
-**HTML, CSS, JavaScript, Angular, NodeJS, Python, C, C#, Java | SQL, MySQL, TypeScript, Django | Git, Github**
+**HTML, CSS, JavaScript, Angular, NodeJS, Python, | SQL, MySQL, TypeScript, Django | Git, Github**
 
 <img 
     align="left" 
@@ -41,18 +41,6 @@ Me chamo Matheus Bordinassi, tenho 20 anos e sou natural do interior de SP. Conc
 
 <img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
-
-<img align="left" alt="C" title="C" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
-/>
-
-<img align="left" alt="C#" title="C#" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
-/>
-
-<img align="left" alt="Java" title="Java" width="30px" style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
 />
 
 <img align="left" alt="SQL" title="SQL" width="30px" style="padding-right: 10px;"
