@@ -1,7 +1,7 @@
 # 👨‍💻 Matheus Bordinassi
 **`Estudante de ciência da computação`**
 
-Me chamo Matheus Bordinassi, tenho 20 anos e sou natural do interior de SP. Concluí o ensino médio em 2022 e agora estou fazendo bacharelado em ciência da computação na Universidade Paulista em São José do Rio Preto. Sou apaixonado por tecnologia desde pequeno e meu objetivo na área é melhorar não somente como desenvolvedor, mas também, como pessoa no geral. [Meu LinkedIn](https://www.linkedin.com/in/matheusbordinassi/) para contato profissional.
+Me chamo Matheus Bordinassi, tenho 21 anos e sou natural do interior de SP. Concluí o ensino médio em 2022 e agora estou fazendo bacharelado em ciência da computação na Universidade Paulista em São José do Rio Preto. Sou apaixonado por tecnologia desde pequeno e meu objetivo na área é melhorar não somente como desenvolvedor, mas também, como pessoa no geral. [Meu LinkedIn](https://www.linkedin.com/in/matheusbordinassi/) para contato profissional.
 
 ### 🤖 Linguagens e Tecnologias
 
